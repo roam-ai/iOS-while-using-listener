@@ -16,7 +16,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
         Roam.delegate = self
-        Roam.initialize("701ca389-e233-4f46-a931-d68fd22e9618")
+        Roam.initialize("<SECRET-KEY>")
         return true
     }
 
